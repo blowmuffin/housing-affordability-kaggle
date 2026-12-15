@@ -23,7 +23,7 @@ submissions that differed only in the seen-ZIP level (×1.0 → 8.360, ×0.995 �
 logit −0.042 / −0.055 → 8.295 / 8.295; all listed in `EXPERIMENTS.md` and in the Kaggle submission history). It is one
 scalar applied identically to every ZIP — no per-ZIP target information was or can be recovered this way — but it is a
 use of leaderboard feedback, and I state it openly so the organisers can judge it against the data-leakage note of the
-competition. Its effect on the private score is about −0.07 (e.g. `blend11_s1`, no drift, 8.131 vs `blend11_lgt`
+competition. Its effect on the private score is about −0.08 (e.g. `blend11_s1`, no drift, 8.131 vs `blend11_lgt`
 8.054 with the same model part). Replacing it by the data-only value is a one-line change (`JUL_SHIFT = -0.019`).
 
 ## 3. New ZIPs — the modelling problem
