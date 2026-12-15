@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="d" viewBox="0 0 1120 470"  role="img" aria-label="Neighbour-attention network: neighbours along the ZIP-number line become tokens, a pair network scores them, softmax pooling combines their values with the query encoding, and a head outputs the prediction."><rect width="1120" height="470" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#151a2e"/></marker></defs>
+<g font-family="Red Hat Text,sans-serif" font-size="13" fill="#151a2e">
+<line x1="40" y1="78" x2="1080" y2="78" stroke="#151a2e" stroke-width="1.4"/>
+<text x="1080" y="104" text-anchor="end" opacity=".7">ZIP number →</text>
+<g><circle cx="90" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="90" y="62" text-anchor="middle" font-size="12">52</text><circle cx="165" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="165" y="62" text-anchor="middle" font-size="12">41</text><circle cx="260" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="260" y="62" text-anchor="middle" font-size="12">47</text><circle cx="350" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="350" y="62" text-anchor="middle" font-size="12">38</text><circle cx="420" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="420" y="62" text-anchor="middle" font-size="12">55</text><circle cx="495" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="495" y="62" text-anchor="middle" font-size="12">44</text><circle cx="605" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="605" y="62" text-anchor="middle" font-size="12">49</text><circle cx="670" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="670" y="62" text-anchor="middle" font-size="12">36</text><circle cx="750" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="750" y="62" text-anchor="middle" font-size="12">58</text><circle cx="840" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="840" y="62" text-anchor="middle" font-size="12">43</text><circle cx="920" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="920" y="62" text-anchor="middle" font-size="12">61</text><circle cx="1015" cy="78" r="7" fill="none" stroke="#151a2e" stroke-width="1.6"/><text x="1015" y="62" text-anchor="middle" font-size="12">40</text></g>
+<circle cx="560" cy="78" r="11" fill="#d0105a"/>
+<text x="560" y="114" text-anchor="middle" font-weight="700" fill="#d0105a">query ZIP · label unknown</text>
+<text x="40" y="24" font-weight="700">1 · 32 nearest labelled ZIP codes by number (12 drawn, label above each)</text>
+<rect x="120" y="140" width="880" height="56" rx="5" fill="none" stroke="#151a2e" stroke-width="1.4"/>
+<g stroke="#151a2e" stroke-width="1"><line x1="270" y1="140" x2="270" y2="196"/><line x1="420" y1="140" x2="420" y2="196"/><line x1="600" y1="140" x2="600" y2="196"/><line x1="690" y1="140" x2="690" y2="196"/><line x1="800" y1="140" x2="800" y2="196"/></g>
+<text x="195" y="173" text-anchor="middle">enc(query)</text><text x="345" y="173" text-anchor="middle">enc(neighbour)</text><text x="510" y="173" text-anchor="middle">enc(q) − enc(n)</text>
+<text x="645" y="173" text-anchor="middle" fill="#d0105a" font-weight="700">label y</text><text x="745" y="173" text-anchor="middle">log(1+dist)</text><text x="900" y="173" text-anchor="middle">same zip3 · metro · city · state</text>
+<text x="40" y="128" font-weight="700">2 · one token per neighbour</text>
+<line x1="560" y1="120" x2="560" y2="137" stroke="#151a2e" stroke-dasharray="3 4" marker-end="url(#ar)"/>
+<rect x="440" y="232" width="240" height="46" rx="5" fill="none" stroke="#151a2e" stroke-width="1.4"/>
+<text x="560" y="260" text-anchor="middle" font-weight="700">pair network (shared)</text>
+<line x1="560" y1="196" x2="560" y2="229" stroke="#151a2e" marker-end="url(#ar)"/>
+<path d="M500 278 L380 318" stroke="#151a2e" fill="none" marker-end="url(#ar)"/><path d="M620 278 L740 318" stroke="#151a2e" fill="none" marker-end="url(#ar)"/>
+<text x="350" y="338" text-anchor="middle">attention logit aₖ</text><text x="770" y="338" text-anchor="middle">value vector vₖ</text>
+<rect x="430" y="350" width="260" height="46" rx="5" fill="none" stroke="#d0105a" stroke-width="2"/>
+<text x="560" y="378" text-anchor="middle" font-weight="700">Σ softmax(a)ₖ · vₖ</text>
+<path d="M350 346 C350 372 400 373 427 373" stroke="#151a2e" fill="none" marker-end="url(#ar)"/><path d="M770 346 C770 372 720 373 693 373" stroke="#151a2e" fill="none" marker-end="url(#ar)"/>
+<rect x="770" y="410" width="300" height="46" rx="5" fill="none" stroke="#151a2e" stroke-width="1.4"/>
+<text x="920" y="438" text-anchor="middle" font-weight="700">head → sigmoid × 100</text>
+<path d="M690 386 C740 386 740 433 767 433" stroke="#151a2e" fill="none" marker-end="url(#ar)"/>
+<text x="560" y="434" text-anchor="middle" opacity=".8">+ enc(query), ZIP3 / metro / state embeddings</text>
+<line x1="722" y1="430" x2="767" y2="430" stroke="#151a2e" stroke-dasharray="3 4"/>
+<text x="40" y="232" font-weight="700">3 · score and pool</text>
+<text x="40" y="256" opacity=".8">training only: 25% of</text><text x="40" y="274" opacity=".8">tokens hidden at random</text><text x="40" y="292" opacity=".8">(“neighbour dropout”)</text>
+</g></svg>

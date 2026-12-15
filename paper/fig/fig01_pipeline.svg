@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-label="Pipeline: seen ZIP codes take their June value plus a July drift; new ZIP codes go through feature families, seven models and a non-negative blend; both join into the submission."><rect width="1200" height="330" fill="#0b1f4b"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffffff"/></marker>
+<marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff6fa3"/></marker></defs>
+<g fill="none" stroke="#ffffff" stroke-width="1.6">
+<rect x="20" y="110" width="150" height="110" rx="6"/>
+<rect x="210" y="28" width="160" height="70" rx="6"/>
+<rect x="210" y="225" width="160" height="70" rx="6"/>
+<rect x="410" y="28" width="190" height="70" rx="6"/>
+<rect x="410" y="205" width="190" height="110" rx="6"/>
+<rect x="640" y="28" width="210" height="70" rx="6" stroke="#ff6fa3" stroke-width="2"/>
+<rect x="640" y="190" width="210" height="135" rx="6"/>
+<rect x="885" y="225" width="125" height="70" rx="6"/>
+<rect x="1045" y="110" width="140" height="110" rx="6" stroke="#ff6fa3" stroke-width="2.4"/>
+</g>
+<g stroke="#ffffff" stroke-width="1.6" fill="none" marker-end="url(#ah)">
+<path d="M170 140 C190 140 190 63 208 63"/><path d="M170 190 C190 190 190 260 208 260"/>
+<path d="M370 63H408"/><path d="M370 260H408"/><path d="M600 63H638"/><path d="M600 260H638"/><path d="M850 260H883"/>
+<path d="M1010 260 C1028 260 1028 195 1043 195"/>
+</g>
+<path d="M850 63 C1000 63 1020 135 1043 135" stroke="#ff6fa3" stroke-width="2" fill="none" marker-end="url(#ah2)"/>
+<g fill="#ffffff" font-family="Red Hat Text,sans-serif" font-size="14">
+<text x="95" y="146" text-anchor="middle" font-weight="700" font-size="15">Competition files</text>
+<text x="95" y="170" text-anchor="middle" opacity=".8">train: May + June</text>
+<text x="95" y="190" text-anchor="middle" opacity=".8">test: July</text>
+<text x="290" y="58" text-anchor="middle" font-weight="700" font-size="15">6,830 seen ZIPs</text>
+<text x="290" y="80" text-anchor="middle" opacity=".8">20% of the score</text>
+<text x="290" y="255" text-anchor="middle" font-weight="700" font-size="15">1,704 new ZIPs</text>
+<text x="290" y="277" text-anchor="middle" opacity=".8">80% of the score</text>
+<text x="505" y="58" text-anchor="middle" font-weight="700" font-size="15">June value</text>
+<text x="505" y="80" text-anchor="middle" opacity=".8">persistence</text>
+<text x="505" y="232" text-anchor="middle" font-weight="700" font-size="15">Feature families</text>
+<text x="505" y="256" text-anchor="middle" opacity=".8">base · rel · rel2</text>
+<text x="505" y="276" text-anchor="middle" opacity=".8">lab · gwr (out-of-fold)</text>
+<text x="505" y="298" text-anchor="middle" opacity=".8">ZIP number as 1-D map</text>
+<text x="745" y="58" text-anchor="middle" font-weight="700" font-size="15">July drift</text>
+<text x="745" y="80" text-anchor="middle" opacity=".8">logit − 0.048, all rows</text>
+<text x="655" y="214" font-weight="700" font-size="15">Seven models · weight</text>
+<text x="655" y="240" opacity=".85">TabPFN v2</text><rect x="800" y="229" width="37" height="12" fill="#ff6fa3"/>
+<text x="655" y="264" opacity=".85">5 attention nets</text><rect x="800" y="253" width="40" height="12" fill="#ffffff" opacity=".85"/>
+<text x="655" y="288" opacity=".85">LightGBM</text><rect x="800" y="277" width="15" height="12" fill="#ffffff" opacity=".55"/>
+<text x="655" y="312" opacity=".65" font-size="12.5">bars: 0.27 · 0.62 · 0.11</text>
+<text x="947" y="255" text-anchor="middle" font-weight="700" font-size="15">NNLS blend</text>
+<text x="947" y="277" text-anchor="middle" opacity=".8">+ same drift</text>
+<text x="1115" y="146" text-anchor="middle" font-weight="700" font-size="15">Submission</text>
+<text x="1115" y="170" text-anchor="middle" opacity=".8">8,534 rows</text>
+<text x="1115" y="196" text-anchor="middle" fill="#ff6fa3" font-weight="700">private 7.999</text>
+</g>
+</svg>

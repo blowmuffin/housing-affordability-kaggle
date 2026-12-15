@@ -6,7 +6,7 @@ Kaggle community competition by Melissa Data Science. Final private leaderboard:
 
 | Document | Content |
 |---|---|
-| [paper/index.html](paper/index.html) | full write-up in paper form, with figures and tables (open in a browser) |
+| [PAPER.md](PAPER.md) | full write-up in paper form, with figures and tables (renders on GitHub; [paper/index.html](paper/index.html) is the interactive version) |
 | [METHODOLOGY.md](METHODOLOGY.md) | modelling approach, feature engineering, validation, compliance statement |
 | [ENVIRONMENT.md](ENVIRONMENT.md) | hardware, operating system, library versions, run times |
 | [EXPERIMENTS.md](EXPERIMENTS.md) | working log: every CV run, every submission, dead ends |
