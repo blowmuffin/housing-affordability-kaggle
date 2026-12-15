@@ -1,0 +1,3 @@
+nbr.py n_k48nd_eb_nf10 '{"K":48,"epochs":150,"emb":16,"ndrop":0.4,"nf":10,"fold_seed":0}'
+nbr.py n_w128k48_eb_nf10 '{"K":48,"width":128,"epochs":250,"emb":16,"ndrop":0.4,"nf":10,"fold_seed":0}'
+nbr.py n_w128nd4_eb_nf10 '{"width":128,"epochs":250,"emb":16,"ndrop":0.4,"nf":10,"fold_seed":0}'

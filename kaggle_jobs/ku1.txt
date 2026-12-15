@@ -1,0 +1,1 @@
+nbr.py n_emb250_u16_eb_nf10 '{"epochs":250,"emb":16,"nf":10,"Ku":16,"fold_seed":0}'

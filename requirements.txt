@@ -1,0 +1,10 @@
+# Python 3.13 (3.10+ should work). See ENVIRONMENT.md for what was recorded exactly.
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.4
+lightgbm>=4.0
+torch>=2.2          # CUDA build for the neural-network runs
+tabpfn==9.2.0       # TabPFN v2 weights (public, ungated) are downloaded on first use
+kaggle              # optional: only for src/kjob.py (running jobs as Kaggle kernels)
+# xgboost, catboost: optional, imported lazily; only for development experiments, not used in the final blend

@@ -1,0 +1,8 @@
+nbr.py n_w64nd_nf10 '{"width":64,"epochs":250,"emb":16,"ndrop":0.25,"nf":10,"fold_seed":0}'
+nbr.py n_lab250_nf10 '{"epochs":250,"emb":16,"lab":"lab,gwr","nf":10,"fold_seed":0}'
+nbr.py n_w128nd_nf10_fs1 '{"width":128,"epochs":250,"emb":16,"ndrop":0.25,"nf":10,"fold_seed":1}'
+nbr.py n_w64nd_nf10_fs1 '{"width":64,"epochs":250,"emb":16,"ndrop":0.25,"nf":10,"fold_seed":1}'
+nbr.py n_lab250_nf10_fs1 '{"epochs":250,"emb":16,"lab":"lab,gwr","nf":10,"fold_seed":1}'
+nbr.py n_w128nd_nf10_fs2 '{"width":128,"epochs":250,"emb":16,"ndrop":0.25,"nf":10,"fold_seed":2}'
+nbr.py n_w64nd_nf10_fs2 '{"width":64,"epochs":250,"emb":16,"ndrop":0.25,"nf":10,"fold_seed":2}'
+nbr.py n_lab250_nf10_fs2 '{"epochs":250,"emb":16,"lab":"lab,gwr","nf":10,"fold_seed":2}'

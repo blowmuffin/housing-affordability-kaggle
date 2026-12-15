@@ -1,0 +1,2 @@
+nbr.py _ksmoke '{"epochs":2,"bags":1,"nf":2,"emb":16,"ndrop":0.25}'
+cv.py _ksmoke2 base,rel,lab '{"model":"mlp","bags":1,"epochs":2,"nf":2}'

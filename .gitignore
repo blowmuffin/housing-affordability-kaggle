@@ -1,0 +1,29 @@
+# competition data must not be redistributed
+data/
+lb/
+# Kaggle kernel build folders (embedded copies of src/ + downloaded outputs); the job lists are kept
+kaggle_jobs/*/
+src/catboost_info/
+__pycache__/
+# keep only the two final submissions and the 91 runs behind the winning one (see repro/)
+subs/*
+!subs/blend19_tb.csv
+!subs/blend11_lgt_tb.csv
+oof/*
+!oof/scores.tsv
+!oof/l_xs_bl_nf10*
+!oof/l_xs_bl_tb1*
+!oof/n_e250_eb_nf10*
+!oof/n_e250_tb1*
+!oof/n_emb250_eb_nf10*
+!oof/n_emb250_tb1*
+!oof/n_w128e250_eb_nf10*
+!oof/n_w128e250_tb1*
+!oof/n_w64nd_eb_nf10*
+!oof/n_w64nd_tb1*
+!oof/n_lab250_eb_nf10*
+!oof/n_lab250_tb1*
+!oof/t_free_nf10*
+!oof/t_free_tb1*
+# local draft of the reply to the organisers
+verification_email.txt

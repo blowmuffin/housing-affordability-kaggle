@@ -1,0 +1,2 @@
+nbr.py n_w64nd_u16_eb_nf10 '{"width":64,"epochs":250,"emb":16,"ndrop":0.25,"nf":10,"Ku":16,"fold_seed":0}'
+nbr.py n_w128nd_u16_eb_nf10 '{"width":128,"epochs":250,"emb":16,"ndrop":0.25,"nf":10,"Ku":16,"fold_seed":0}'
