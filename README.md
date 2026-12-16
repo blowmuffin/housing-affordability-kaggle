@@ -7,6 +7,7 @@ Kaggle community competition by Melissa Data Science. Final private leaderboard:
 | Document | Content |
 |---|---|
 | [PAPER.md](PAPER.md) | full write-up in paper form, with figures and tables (renders on GitHub; [paper/index.html](paper/index.html) is the interactive version) |
+| [kaggle_writeup.md](kaggle_writeup.md) | shorter solution write-up as posted on Kaggle ([published here](https://www.kaggle.com/competitions/predicting-housing-affordability-in-the-u-s/writeups/43rd-place-persistence-for-seen-zips-attention)); cover and card images in `paper/kaggle/` |
 | [METHODOLOGY.md](METHODOLOGY.md) | modelling approach, feature engineering, validation, compliance statement |
 | [ENVIRONMENT.md](ENVIRONMENT.md) | hardware, operating system, library versions, run times |
 | [EXPERIMENTS.md](EXPERIMENTS.md) | working log: every CV run, every submission, dead ends |
